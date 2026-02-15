@@ -1,0 +1,23 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="18" y1="16" x2="302" y2="308" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2F2F7"/>
+      <stop offset="1" stop-color="#ECEEF3"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="88" y1="54" x2="230" y2="258" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34C759"/>
+      <stop offset="1" stop-color="#2CAB4C"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="18" y="16" width="288" height="288" rx="72" fill="url(#bg)"/>
+  <rect x="18.5" y="16.5" width="287" height="287" rx="71.5" stroke="#DDE1E7"/>
+
+  <path d="M162 74C114.503 74 76 112.503 76 160C76 207.497 114.503 246 162 246C209.497 246 248 207.497 248 160" stroke="url(#ring)" stroke-width="34" stroke-linecap="round"/>
+  <rect x="136" y="123" width="20" height="74" rx="10" fill="#1C1C1E"/>
+  <rect x="168" y="123" width="20" height="74" rx="10" fill="#1C1C1E"/>
+
+  <text x="352" y="196" fill="#1C1C1E" font-family="Avenir Next, Avenir, SF Pro Display, Helvetica Neue, Arial, sans-serif" font-size="136" font-weight="700" letter-spacing="-2.5">
+    Breaker
+  </text>
+</svg>
